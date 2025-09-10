@@ -1,0 +1,1 @@
+const USE_FIREBASE=false;async function enviarPedidoFirebase(p){return 'demo-'+Math.random().toString(36).slice(2,8);}
